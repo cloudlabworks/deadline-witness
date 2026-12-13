@@ -15,7 +15,8 @@ import sys
 
 
 def main(path: str) -> int:
-    recs = [json.loads(line) for line in open(path, encoding="utf-8") if line.strip()]
+    with open(path, encoding="utf-8") as source:
+        recs = [json.loads(line) for line in source if line.strip()]
     start = next((r for r in recs if r["kind"] == "start"), None)
     if start is None:
         print("FAIL: no start receipt")
@@ -27,6 +28,15 @@ def main(path: str) -> int:
     stops = [r for r in recs if r["kind"] == "stop"]
     ticks = [r for r in recs if r["kind"] == "tick"]
     problems = []
+    if sum(r["kind"] == "start" for r in recs) != 1:
+        problems.append("expected exactly one start receipt")
+    if not events:
+        problems.append("no event receipts")
+    if deadline <= 0 or period <= 0:
+        problems.append("non-positive deadline or period")
+    if any(r["kind"] == "error" for r in recs):
+        problems.append("target emitted error receipt")
+    event_by_seq = {e["seq"]: e for e in events}
 
     # 1. Event sequence numbers are 1..N with no gaps, timestamps non-decreasing.
     seqs = [e["seq"] for e in events]
@@ -60,6 +70,11 @@ def main(path: str) -> int:
 
     # 3. Each miss: age exceeds the deadline, and detection lag is bounded by one tick.
     for m in misses:
+        e = event_by_seq.get(m["seq"])
+        if e is None:
+            problems.append(f"miss seq {m['seq']} has no event")
+        elif m["t_ns"] - e["t_ns"] != m["age_ns"]:
+            problems.append(f"miss seq {m['seq']} age differs from event timestamps")
         if m["age_ns"] <= deadline:
             problems.append(f"miss seq {m['seq']} age {m['age_ns']} <= deadline")
         lag = m["age_ns"] - deadline
@@ -74,7 +89,10 @@ def main(path: str) -> int:
     for m in misses:
         s = next((s for s in stops if s["seq"] == m["seq"]), None)
         if s is not None:
-            stop_lat.append(s["t_ns"] - m["t_ns"])
+            latency = s["t_ns"] - m["t_ns"]
+            if latency < 0:
+                problems.append(f"STOP seq {m['seq']} precedes its miss")
+            stop_lat.append(latency)
 
     # 5. Tick period from tick receipts.
     tick_periods = []
