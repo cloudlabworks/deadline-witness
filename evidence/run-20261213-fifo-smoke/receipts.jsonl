@@ -1,0 +1,113 @@
+{"kind":"start","path":"/dev/witness","t_ns":322189136140202,"period_ns":10000000,"deadline_ns":50000000,"pid":21340181,"deadline_policy":"SCHED_FIFO","deadline_prio":40}
+{"kind":"tick","n":100,"t_ns":322190136480645,"max_late_ns":485483}
+{"kind":"event","seq":1,"t_ns":322190315114355,"bytes":17,"payload":"hello-from-shell"}
+{"kind":"miss","seq":1,"t_ns":322190366375457,"age_ns":51261102,"deadline_ns":50000000}
+{"kind":"stop","seq":1,"t_ns":322190366422251}
+{"kind":"event","seq":2,"t_ns":322190468803686,"bytes":5,"payload":"evt 1"}
+{"kind":"event","seq":3,"t_ns":322190489614422,"bytes":5,"payload":"evt 2"}
+{"kind":"event","seq":4,"t_ns":322190510579075,"bytes":5,"payload":"evt 3"}
+{"kind":"event","seq":5,"t_ns":322190531959977,"bytes":5,"payload":"evt 4"}
+{"kind":"event","seq":6,"t_ns":322190553592265,"bytes":5,"payload":"evt 5"}
+{"kind":"event","seq":7,"t_ns":322190574703372,"bytes":5,"payload":"evt 6"}
+{"kind":"event","seq":8,"t_ns":322190595573207,"bytes":5,"payload":"evt 7"}
+{"kind":"event","seq":9,"t_ns":322190616938724,"bytes":5,"payload":"evt 8"}
+{"kind":"event","seq":10,"t_ns":322190638933429,"bytes":5,"payload":"evt 9"}
+{"kind":"event","seq":11,"t_ns":322190659572588,"bytes":6,"payload":"evt 10"}
+{"kind":"event","seq":12,"t_ns":322190680574341,"bytes":6,"payload":"evt 11"}
+{"kind":"event","seq":13,"t_ns":322190701606009,"bytes":6,"payload":"evt 12"}
+{"kind":"event","seq":14,"t_ns":322190722571221,"bytes":6,"payload":"evt 13"}
+{"kind":"event","seq":15,"t_ns":322190743607267,"bytes":6,"payload":"evt 14"}
+{"kind":"event","seq":16,"t_ns":322190764531489,"bytes":6,"payload":"evt 15"}
+{"kind":"event","seq":17,"t_ns":322190785568183,"bytes":6,"payload":"evt 16"}
+{"kind":"event","seq":18,"t_ns":322190806626063,"bytes":6,"payload":"evt 17"}
+{"kind":"event","seq":19,"t_ns":322190827537531,"bytes":6,"payload":"evt 18"}
+{"kind":"event","seq":20,"t_ns":322190848638196,"bytes":6,"payload":"evt 19"}
+{"kind":"event","seq":21,"t_ns":322190869590383,"bytes":6,"payload":"evt 20"}
+{"kind":"event","seq":22,"t_ns":322190890715840,"bytes":6,"payload":"evt 21"}
+{"kind":"event","seq":23,"t_ns":322190911509832,"bytes":6,"payload":"evt 22"}
+{"kind":"event","seq":24,"t_ns":322190932564405,"bytes":6,"payload":"evt 23"}
+{"kind":"event","seq":25,"t_ns":322190953560152,"bytes":6,"payload":"evt 24"}
+{"kind":"event","seq":26,"t_ns":322190974658718,"bytes":6,"payload":"evt 25"}
+{"kind":"event","seq":27,"t_ns":322190995566403,"bytes":6,"payload":"evt 26"}
+{"kind":"event","seq":28,"t_ns":322191016537260,"bytes":6,"payload":"evt 27"}
+{"kind":"event","seq":29,"t_ns":322191037473412,"bytes":6,"payload":"evt 28"}
+{"kind":"event","seq":30,"t_ns":322191058551546,"bytes":6,"payload":"evt 29"}
+{"kind":"event","seq":31,"t_ns":322191079596920,"bytes":6,"payload":"evt 30"}
+{"kind":"event","seq":32,"t_ns":322191100455612,"bytes":6,"payload":"evt 31"}
+{"kind":"event","seq":33,"t_ns":322191121552537,"bytes":6,"payload":"evt 32"}
+{"kind":"tick","n":200,"t_ns":322191136667013,"max_late_ns":485483}
+{"kind":"event","seq":34,"t_ns":322191142536567,"bytes":6,"payload":"evt 33"}
+{"kind":"event","seq":35,"t_ns":322191163627006,"bytes":6,"payload":"evt 34"}
+{"kind":"event","seq":36,"t_ns":322191184485501,"bytes":6,"payload":"evt 35"}
+{"kind":"event","seq":37,"t_ns":322191205715031,"bytes":6,"payload":"evt 36"}
+{"kind":"event","seq":38,"t_ns":322191226539866,"bytes":6,"payload":"evt 37"}
+{"kind":"event","seq":39,"t_ns":322191247500555,"bytes":6,"payload":"evt 38"}
+{"kind":"event","seq":40,"t_ns":322191268592924,"bytes":6,"payload":"evt 39"}
+{"kind":"event","seq":41,"t_ns":322191289618903,"bytes":6,"payload":"evt 40"}
+{"kind":"event","seq":42,"t_ns":322191310498459,"bytes":6,"payload":"evt 41"}
+{"kind":"event","seq":43,"t_ns":322191331836002,"bytes":6,"payload":"evt 42"}
+{"kind":"event","seq":44,"t_ns":322191352597353,"bytes":6,"payload":"evt 43"}
+{"kind":"event","seq":45,"t_ns":322191373514949,"bytes":6,"payload":"evt 44"}
+{"kind":"event","seq":46,"t_ns":322191394477734,"bytes":6,"payload":"evt 45"}
+{"kind":"event","seq":47,"t_ns":322191415529785,"bytes":6,"payload":"evt 46"}
+{"kind":"event","seq":48,"t_ns":322191436606328,"bytes":6,"payload":"evt 47"}
+{"kind":"event","seq":49,"t_ns":322191457527028,"bytes":6,"payload":"evt 48"}
+{"kind":"event","seq":50,"t_ns":322191478613235,"bytes":6,"payload":"evt 49"}
+{"kind":"event","seq":51,"t_ns":322191499525930,"bytes":6,"payload":"evt 50"}
+{"kind":"miss","seq":51,"t_ns":322191556629258,"age_ns":57103328,"deadline_ns":50000000}
+{"kind":"stop","seq":51,"t_ns":322191556991295}
+{"kind":"event","seq":52,"t_ns":322191700611508,"bytes":6,"payload":"evt 51"}
+{"kind":"event","seq":53,"t_ns":322191721553902,"bytes":6,"payload":"evt 52"}
+{"kind":"event","seq":54,"t_ns":322191742728970,"bytes":6,"payload":"evt 53"}
+{"kind":"event","seq":55,"t_ns":322191763615915,"bytes":6,"payload":"evt 54"}
+{"kind":"event","seq":56,"t_ns":322191784574263,"bytes":6,"payload":"evt 55"}
+{"kind":"event","seq":57,"t_ns":322191805585139,"bytes":6,"payload":"evt 56"}
+{"kind":"event","seq":58,"t_ns":322191826507695,"bytes":6,"payload":"evt 57"}
+{"kind":"event","seq":59,"t_ns":322191847500801,"bytes":6,"payload":"evt 58"}
+{"kind":"event","seq":60,"t_ns":322191868620982,"bytes":6,"payload":"evt 59"}
+{"kind":"event","seq":61,"t_ns":322191889652647,"bytes":6,"payload":"evt 60"}
+{"kind":"event","seq":62,"t_ns":322191910569826,"bytes":6,"payload":"evt 61"}
+{"kind":"event","seq":63,"t_ns":322191931504600,"bytes":6,"payload":"evt 62"}
+{"kind":"event","seq":64,"t_ns":322191952535540,"bytes":6,"payload":"evt 63"}
+{"kind":"event","seq":65,"t_ns":322191973631851,"bytes":6,"payload":"evt 64"}
+{"kind":"event","seq":66,"t_ns":322191994520415,"bytes":6,"payload":"evt 65"}
+{"kind":"event","seq":67,"t_ns":322192015520168,"bytes":6,"payload":"evt 66"}
+{"kind":"event","seq":68,"t_ns":322192036531172,"bytes":6,"payload":"evt 67"}
+{"kind":"event","seq":69,"t_ns":322192057498770,"bytes":6,"payload":"evt 68"}
+{"kind":"event","seq":70,"t_ns":322192078536375,"bytes":6,"payload":"evt 69"}
+{"kind":"event","seq":71,"t_ns":322192099476980,"bytes":6,"payload":"evt 70"}
+{"kind":"event","seq":72,"t_ns":322192120563955,"bytes":6,"payload":"evt 71"}
+{"kind":"tick","n":300,"t_ns":322192136683638,"max_late_ns":485483}
+{"kind":"event","seq":73,"t_ns":322192141552383,"bytes":6,"payload":"evt 72"}
+{"kind":"event","seq":74,"t_ns":322192162565256,"bytes":6,"payload":"evt 73"}
+{"kind":"event","seq":75,"t_ns":322192183523954,"bytes":6,"payload":"evt 74"}
+{"kind":"event","seq":76,"t_ns":322192204445768,"bytes":6,"payload":"evt 75"}
+{"kind":"event","seq":77,"t_ns":322192225630920,"bytes":6,"payload":"evt 76"}
+{"kind":"event","seq":78,"t_ns":322192246487609,"bytes":6,"payload":"evt 77"}
+{"kind":"event","seq":79,"t_ns":322192267450253,"bytes":6,"payload":"evt 78"}
+{"kind":"event","seq":80,"t_ns":322192288451233,"bytes":6,"payload":"evt 79"}
+{"kind":"event","seq":81,"t_ns":322192309579399,"bytes":6,"payload":"evt 80"}
+{"kind":"event","seq":82,"t_ns":322192330479063,"bytes":6,"payload":"evt 81"}
+{"kind":"event","seq":83,"t_ns":322192351610679,"bytes":6,"payload":"evt 82"}
+{"kind":"event","seq":84,"t_ns":322192372546385,"bytes":6,"payload":"evt 83"}
+{"kind":"event","seq":85,"t_ns":322192393560880,"bytes":6,"payload":"evt 84"}
+{"kind":"event","seq":86,"t_ns":322192414474858,"bytes":6,"payload":"evt 85"}
+{"kind":"event","seq":87,"t_ns":322192435675303,"bytes":6,"payload":"evt 86"}
+{"kind":"event","seq":88,"t_ns":322192456797404,"bytes":6,"payload":"evt 87"}
+{"kind":"event","seq":89,"t_ns":322192477528365,"bytes":6,"payload":"evt 88"}
+{"kind":"event","seq":90,"t_ns":322192498515781,"bytes":6,"payload":"evt 89"}
+{"kind":"event","seq":91,"t_ns":322192519582360,"bytes":6,"payload":"evt 90"}
+{"kind":"event","seq":92,"t_ns":322192540633427,"bytes":6,"payload":"evt 91"}
+{"kind":"event","seq":93,"t_ns":322192561607956,"bytes":6,"payload":"evt 92"}
+{"kind":"event","seq":94,"t_ns":322192582512704,"bytes":6,"payload":"evt 93"}
+{"kind":"event","seq":95,"t_ns":322192603495014,"bytes":6,"payload":"evt 94"}
+{"kind":"event","seq":96,"t_ns":322192624715635,"bytes":6,"payload":"evt 95"}
+{"kind":"event","seq":97,"t_ns":322192656555245,"bytes":6,"payload":"evt 96"}
+{"kind":"event","seq":98,"t_ns":322192677446776,"bytes":6,"payload":"evt 97"}
+{"kind":"event","seq":99,"t_ns":322192698477907,"bytes":6,"payload":"evt 98"}
+{"kind":"event","seq":100,"t_ns":322192719547725,"bytes":6,"payload":"evt 99"}
+{"kind":"event","seq":101,"t_ns":322192740496966,"bytes":7,"payload":"evt 100"}
+{"kind":"miss","seq":101,"t_ns":322192796498066,"age_ns":56001100,"deadline_ns":50000000}
+{"kind":"stop","seq":101,"t_ns":322192796785623}
+{"kind":"tick","n":400,"t_ns":322193136546966,"max_late_ns":9541477}
+{"kind":"tick","n":500,"t_ns":322194136862235,"max_late_ns":9541477}

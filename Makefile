@@ -8,7 +8,7 @@ TARGET ?= gcc_ntox86_64
 CFLAGS ?= -O2 -Wall -Wextra -std=gnu11
 BUILD  := build/$(TARGET)
 
-BINS := $(BUILD)/witness $(BUILD)/feed
+BINS := $(BUILD)/witness $(BUILD)/feed $(BUILD)/hog
 
 all: $(BINS)
 
