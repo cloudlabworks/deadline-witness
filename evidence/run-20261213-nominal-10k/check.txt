@@ -1,0 +1,6 @@
+receipts=10115 events=10000 misses=1 stops=1 ticks_logged=112
+deadline_ms=50 period_ms=10
+tick period ms: mean=10.0000 min=9.9966 max=10.0027
+miss seq=10000 age_ms=54.641 detect_lag_ms=4.641
+miss->STOP latency us: max=95.8
+PASS

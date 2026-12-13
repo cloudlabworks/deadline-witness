@@ -1,0 +1,16 @@
+receipts=10138 events=10000 misses=11 stops=11 ticks_logged=115
+deadline_ms=50 period_ms=10
+tick period ms: mean=10.0011 min=9.9957 max=10.1225
+miss seq=182 age_ms=59.841 detect_lag_ms=9.841
+miss seq=365 age_ms=58.776 detect_lag_ms=8.776
+miss seq=548 age_ms=56.645 detect_lag_ms=6.645
+miss seq=731 age_ms=56.801 detect_lag_ms=6.801
+miss seq=914 age_ms=54.887 detect_lag_ms=4.887
+miss seq=1098 age_ms=55.790 detect_lag_ms=5.790
+miss seq=1282 age_ms=57.857 detect_lag_ms=7.857
+miss seq=1466 age_ms=58.752 detect_lag_ms=8.752
+miss seq=1649 age_ms=59.898 detect_lag_ms=9.898
+miss seq=1833 age_ms=58.483 detect_lag_ms=8.483
+miss seq=10000 age_ms=56.786 detect_lag_ms=6.786
+miss->STOP latency us: max=118.8
+PASS

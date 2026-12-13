@@ -22,7 +22,7 @@ SSHPASS="$TARGET_PW" sshpass -e scp "${SSH_OPTS[@]}" build/gcc_ntox86_64/witness
   else
     t "/tmp/feed -n $N -i $I"
   fi
-  t 'sleep 1; cat /dev/witness; slay -f witness'
+  t 'sleep 1; cat /dev/witness; slay -f witness; true'
 } 2>&1 | tee "$OUT/run.txt"
 SSHPASS="$TARGET_PW" sshpass -e scp "${SSH_OPTS[@]}" "root@$TARGET_IP:/tmp/witness.jsonl" "$OUT/receipts.jsonl"
 python3 tools/check_receipts.py "$OUT/receipts.jsonl" | tee "$OUT/check.txt"

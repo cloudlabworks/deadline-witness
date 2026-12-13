@@ -1,0 +1,14 @@
+## mode=overload n=10000 interval_ms=10 hog_prio=30 bursts=10 burst_ms=300
+QNX qnx-hack 8.0.0 2026/10/30-09:10:05EDT x86pc x86_64
+hog: 2 threads at FIFO 30 spun 300 ms
+hog: 2 threads at FIFO 30 spun 300 ms
+hog: 2 threads at FIFO 30 spun 300 ms
+hog: 2 threads at FIFO 30 spun 300 ms
+hog: 2 threads at FIFO 30 spun 300 ms
+hog: 2 threads at FIFO 30 spun 300 ms
+hog: 2 threads at FIFO 30 spun 300 ms
+hog: 2 threads at FIFO 30 spun 300 ms
+hog: 2 threads at FIFO 30 spun 300 ms
+hog: 2 threads at FIFO 30 spun 300 ms
+feed: wrote 10000 events to /dev/witness
+events=10000 misses=11 stops=11 ticks=11561 period_ns=10000000 deadline_ns=50000000
