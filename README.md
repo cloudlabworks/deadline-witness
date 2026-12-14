@@ -143,7 +143,6 @@ python3 -m unittest discover -s tests -v
   `QNX qnx-hack 8.0.0 2026/10/30-09:10:05EDT x86pc x86_64`.
 - **Receipts:** `evidence/run-*/receipts.jsonl` (raw, from the target) and
   `evidence/run-*/check.txt` (checker output).
-- **Clean-checkout rebuild:** `evidence/clean-build-20261214/`.
 
 | Run | What | Result (from the evidence files) |
 |---|---|---|
