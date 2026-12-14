@@ -1,0 +1,11 @@
+## target
+QNX qnx-hack 8.0.0 2026/10/30-09:10:05EDT x86pc x86_64
+## start witness (period 10 ms, deadline 50 ms)
+crw-rw-rw-  1 root root 0,   1 2026-12-14 18:24 /dev/witness
+## shell write
+## feed: 100 on-time events at 20 ms, then one 200 ms gap after event 50
+feed: wrote 100 events to /dev/witness
+## counters (cat /dev/witness)
+events=101 misses=3 stops=3 ticks=498 period_ns=10000000 deadline_ns=50000000
+## stop witness
+ls: /dev/witness: No such file or directory

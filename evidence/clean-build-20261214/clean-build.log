@@ -1,0 +1,64 @@
+## clean build 2026-12-14T18:24:34+00:00 on Linux 6.8.0-155-generic x86_64
+## README step: git clone
+Cloning into '~/dw-clean-20261214-182434'...
+commit 24615df0daf67b2a10c924107b1a3b028f2b8a8f
+## README step: source ~/qnx800/qnxsdp-env.sh
+cc: targets available in ~/qnx800/host/linux/x86_64/etc/qcc:
+	12.2.0,gcc_ntoaarch64le_cxx
+	12.2.0,gcc_ntox86_64_gpp
+## README step: make
+qcc -Vgcc_ntox86_64 -O2 -Wall -Wextra -std=gnu11 -o build/gcc_ntox86_64/witness src/witness.c
+qcc -Vgcc_ntox86_64 -O2 -Wall -Wextra -std=gnu11 -o build/gcc_ntox86_64/feed src/feed.c
+qcc -Vgcc_ntox86_64 -O2 -Wall -Wextra -std=gnu11 -o build/gcc_ntox86_64/hog src/hog.c
+0be5107831c034187bc8c555b71276a405abbe40cc12d8b9712a00790107175c  build/gcc_ntox86_64/feed
+dcb44c5bb94c3bc3d733063b0c66867618954429ce5e81967667713d0d595409  build/gcc_ntox86_64/hog
+55915c744d39c4a45c4cfe2f90f7ef2c66808754b368e4adc56013c1c9f04ac3  build/gcc_ntox86_64/witness
+## README step: tests
+test_duplicate_start_fails (test_check_receipts.ReceiptCheckerTests.test_duplicate_start_fails) ... ok
+test_empty_events_fail (test_check_receipts.ReceiptCheckerTests.test_empty_events_fail) ... ok
+test_error_receipt_fails (test_check_receipts.ReceiptCheckerTests.test_error_receipt_fails) ... ok
+test_forged_age_fails (test_check_receipts.ReceiptCheckerTests.test_forged_age_fails) ... ok
+test_negative_stop_latency_fails (test_check_receipts.ReceiptCheckerTests.test_negative_stop_latency_fails) ... ok
+test_real_run_passes (test_check_receipts.ReceiptCheckerTests.test_real_run_passes) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.008s
+
+OK
+## README step: checker on committed evidence
+-- evidence/run-20261210-115559/receipts.jsonl
+PASS
+-- evidence/run-20261213-fifo-smoke/receipts.jsonl
+PASS
+-- evidence/run-20261213-nominal-10k/receipts.jsonl
+PASS
+-- evidence/run-20261213-overload-10k/receipts.jsonl
+PASS
+## smoke on QEMU target (scripts/run-on-target.sh, builds again from clean)
+qcc -Vgcc_ntox86_64 -O2 -Wall -Wextra -std=gnu11 -o build/gcc_ntox86_64/witness src/witness.c
+qcc -Vgcc_ntox86_64 -O2 -Wall -Wextra -std=gnu11 -o build/gcc_ntox86_64/feed src/feed.c
+qcc -Vgcc_ntox86_64 -O2 -Wall -Wextra -std=gnu11 -o build/gcc_ntox86_64/hog src/hog.c
+0be5107831c034187bc8c555b71276a405abbe40cc12d8b9712a00790107175c  build/gcc_ntox86_64/feed
+dcb44c5bb94c3bc3d733063b0c66867618954429ce5e81967667713d0d595409  build/gcc_ntox86_64/hog
+55915c744d39c4a45c4cfe2f90f7ef2c66808754b368e4adc56013c1c9f04ac3  build/gcc_ntox86_64/witness
+## target
+QNX qnx-hack 8.0.0 2026/10/30-09:10:05EDT x86pc x86_64
+## start witness (period 10 ms, deadline 50 ms)
+crw-rw-rw-  1 root root 0,   1 2026-12-14 18:24 /dev/witness
+## shell write
+## feed: 100 on-time events at 20 ms, then one 200 ms gap after event 50
+feed: wrote 100 events to /dev/witness
+## counters (cat /dev/witness)
+events=101 misses=3 stops=3 ticks=498 period_ns=10000000 deadline_ns=50000000
+## stop witness
+ls: /dev/witness: No such file or directory
+receipts: 113 lines -> evidence/clean-build-20261214/smoke/receipts.jsonl
+receipts=113 events=101 misses=3 stops=3 ticks_logged=5
+deadline_ms=50 period_ms=10
+tick period ms: mean=9.9976 min=9.9922 max=9.9999
+miss seq=1 age_ms=58.039 detect_lag_ms=8.039
+miss seq=51 age_ms=50.023 detect_lag_ms=0.023
+miss seq=101 age_ms=57.994 detect_lag_ms=7.994
+miss->STOP latency us: max=105.8
+PASS
+## done 2026-12-14T18:24:43+00:00 dir=~/dw-clean-20261214-182434
