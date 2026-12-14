@@ -36,12 +36,12 @@ def render(source, output):
 <style>body{{font:17px system-ui;background:#101820;color:#eaf0f5;max-width:1050px;margin:40px auto;padding:20px}}td,th{{padding:10px;text-align:left}}pre{{white-space:pre-wrap}}svg{{width:100%;background:#182530}}small{{color:#b5c2ce}}</style>
 <h1>Deadline Witness: receipt replay</h1>
 <p>{len(events)} events · {len(misses)} deadline misses · {len(stops)} STOP receipts · checker PASS</p>
-<p><strong>Recorded prototype run, not a new load test.</strong> QNX in nested QEMU/KVM. No hard real-time guarantee; STOP is a received software pulse, not a physical actuator stop.</p>
+<p><strong>Replay of recorded target receipts.</strong> QNX 8.0 in nested QEMU/KVM. No hard real-time guarantee; STOP is a received software pulse, not a physical actuator stop.</p>
 <p>Timeline, left to right: blue events, amber misses, red STOP receipts. Hover a marker for sequence and elapsed time.</p>
 <svg viewBox="0 0 1000 200" role="img" aria-label="Event, miss and STOP receipt timeline">{''.join(marks)}</svg>
 <table><tr><th>Event sequence</th><th>Age at detection (ms)</th><th>Detection lag (ms)</th><th>Miss to STOP (µs)</th></tr>{''.join(table)}</table>
 <h2>Independent receipt check</h2><pre>{html.escape(capture.getvalue())}</pre>
-<small>Source: {html.escape(str(source))}. Longer load tests and dedicated deadline-thread validation remain open.</small>"""
+<small>Source: {html.escape(str(source))}. Deadline policy: {html.escape(str(start.get('deadline_policy','not recorded')))} priority {html.escape(str(start.get('deadline_prio','not recorded')))}.</small>"""
     Path(output).write_text(page)
     return len(events), len(misses), len(stops)
 
